@@ -4,6 +4,8 @@
 
 这是一个免费技能，提供一个完整的**手动搜索字词审核流程**。它帮助 AI 助手把已脱敏的报告整理为范围明确的审核：数据能支持什么、哪些信息仍然未知，以及考虑否定关键词前需要检查什么。
 
+**[项目指南（英文）](https://medenh.github.io/google-ads-workflow-kit-lite/) · [完整审核示例（英文）](https://medenh.github.io/google-ads-workflow-kit-lite/#worked-example) · [免费下载 Lite（ZIP）](https://github.com/medenh/google-ads-workflow-kit-lite/archive/refs/heads/main.zip)**
+
 Lite 可以独立使用，包含操作说明、重点参考指南、官方来源链接和虚构的完整示例。它不包含可执行工具、Google Ads 账户连接、凭据或自动修改账户的功能。
 
 ## 试用示例
@@ -41,6 +43,8 @@ Lite 无需配置 Python。AI 助手的访问权限或订阅需要另行准备�
 | 工具 | 无可执行工具 | 两个可选本地 Python 工具：CSV 分类审核和有明确假设范围的经济模型计算 |
 
 [在 Gumroad 购买完整 Google Ads Workflow Kit](https://ahmediscape.gumroad.com/l/google-ads-workflow-kit?utm_source=github&utm_medium=repository&utm_campaign=lite&utm_content=readme_zh_cn)：**Single 为 49 美元**，供一名指定用户使用；**Agency 为 149 美元**，供同一个购买机构内最多五名内部用户使用。两种付费版本的功能文件相同，并可根据附带的商业许可向客户交付完成的计划、报告和分析。
+
+**另一个免费项目：**[Arabic Landing Page Kit Lite](https://github.com/medenh/arabic-landing-page-kit-lite) 可将 JSON 业务说明生成阿拉伯语 RTL 服务网页，并提供仅在本地运行的需求预览。
 
 ## 许可与范围
 

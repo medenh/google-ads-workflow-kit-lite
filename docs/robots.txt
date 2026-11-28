@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://medenh.github.io/google-ads-workflow-kit-lite/sitemap.xml

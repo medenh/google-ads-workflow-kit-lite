@@ -4,6 +4,8 @@
 
 A free skill for one complete, manual **Search Terms Review**. It helps an AI assistant turn a redacted report into a scoped review: what the data supports, what remains unknown, and what needs checking before considering negative keywords.
 
+**[Project guide (English)](https://medenh.github.io/google-ads-workflow-kit-lite/) · [Worked review (English)](https://medenh.github.io/google-ads-workflow-kit-lite/#worked-example) · [Download free Lite (ZIP)](https://github.com/medenh/google-ads-workflow-kit-lite/archive/refs/heads/main.zip)**
+
 Lite is useful on its own. It contains instructions, a focused reference, official source links and a fictional worked example. It includes no executable tools, Google Ads connection, credentials or automatic account changes.
 
 ## Try the example
@@ -41,6 +43,8 @@ A word such as “free” or “jobs” is not automatically irrelevant. Missing
 | Utilities | None | Two optional local Python tools: CSV triage and bounded economics calculations |
 
 [Buy the full Google Ads Workflow Kit on Gumroad](https://ahmediscape.gumroad.com/l/google-ads-workflow-kit?utm_source=github&utm_medium=repository&utm_campaign=lite&utm_content=readme_en): **US$49 Single** for one named user, or **US$149 Agency** for up to five internal users in one purchasing organization. Both paid editions have the same functional files and permit finished client plans, reports and analyses under the included commercial license.
+
+**Related free project:** [Arabic Landing Page Kit Lite](https://github.com/medenh/arabic-landing-page-kit-lite) turns a JSON brief into an Arabic RTL service page, with a local-only inquiry preview.
 
 ## License and scope
 
