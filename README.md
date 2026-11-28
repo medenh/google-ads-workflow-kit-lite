@@ -42,6 +42,8 @@ A word such as “free” or “jobs” is not automatically irrelevant. Missing
 | Resources | Focused reference and fictional CSV review | Larger source-linked reference library, guides and worked cases |
 | Utilities | None | Two optional local Python tools: CSV triage and bounded economics calculations |
 
+The full kit’s main skill and reference library are written mainly in Arabic; setup guides are available in Arabic and English.
+
 [Buy the full Google Ads Workflow Kit on Gumroad](https://ahmediscape.gumroad.com/l/google-ads-workflow-kit?utm_source=github&utm_medium=repository&utm_campaign=lite&utm_content=readme_en): **US$49 Single** for one named user, or **US$149 Agency** for up to five internal users in one purchasing organization. Both paid editions have the same functional files and permit finished client plans, reports and analyses under the included commercial license.
 
 **Related free project:** [Arabic Landing Page Kit Lite](https://github.com/medenh/arabic-landing-page-kit-lite) turns a JSON brief into an Arabic RTL service page, with a local-only inquiry preview.

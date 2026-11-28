@@ -42,6 +42,8 @@ Una palabra como «gratis» o «empleos» no demuestra por sí sola falta de rel
 | Recursos | Referencia centrada y ejemplo CSV ficticio | Biblioteca más amplia con fuentes, guías y casos resueltos |
 | Utilidades | Ninguna | Dos herramientas Python locales opcionales: clasificación CSV y cálculos económicos delimitados |
 
+La habilidad principal y la biblioteca de referencias del kit completo están escritas principalmente en árabe; las guías de configuración están disponibles en árabe e inglés.
+
 [Comprar Google Ads Workflow Kit completo en Gumroad](https://ahmediscape.gumroad.com/l/google-ads-workflow-kit?utm_source=github&utm_medium=repository&utm_campaign=lite&utm_content=readme_es): **49 USD Single**, para una persona identificada, o **149 USD Agency**, para hasta cinco usuarios internos de una misma organización compradora. Ambas ediciones de pago tienen los mismos archivos funcionales y permiten entregar planes, informes y análisis terminados a clientes según la licencia comercial incluida.
 
 **Otro proyecto gratuito:** [Arabic Landing Page Kit Lite](https://github.com/medenh/arabic-landing-page-kit-lite) convierte un documento JSON en una página de servicios en árabe RTL, con una vista previa local de consultas.

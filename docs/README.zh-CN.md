@@ -42,6 +42,8 @@ Lite 无需配置 Python。AI 助手的访问权限或订阅需要另行准备�
 | 资源 | 重点参考指南和虚构 CSV 示例 | 更大的来源参考库、指南及完整案例 |
 | 工具 | 无可执行工具 | 两个可选本地 Python 工具：CSV 分类审核和有明确假设范围的经济模型计算 |
 
+完整版的主技能和参考库主要以阿拉伯语编写；设置指南提供阿拉伯语和英语版本。
+
 [在 Gumroad 购买完整 Google Ads Workflow Kit](https://ahmediscape.gumroad.com/l/google-ads-workflow-kit?utm_source=github&utm_medium=repository&utm_campaign=lite&utm_content=readme_zh_cn)：**Single 为 49 美元**，供一名指定用户使用；**Agency 为 149 美元**，供同一个购买机构内最多五名内部用户使用。两种付费版本的功能文件相同，并可根据附带的商业许可向客户交付完成的计划、报告和分析。
 
 **另一个免费项目：**[Arabic Landing Page Kit Lite](https://github.com/medenh/arabic-landing-page-kit-lite) 可将 JSON 业务说明生成阿拉伯语 RTL 服务网页，并提供仅在本地运行的需求预览。
