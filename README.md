@@ -6,6 +6,8 @@ A free skill for one complete, manual **Search Terms Review**. It helps an AI as
 
 **[Project guide (English)](https://medenh.github.io/google-ads-workflow-kit-lite/) · [Worked review (English)](https://medenh.github.io/google-ads-workflow-kit-lite/#worked-example) · [Download free Lite (ZIP)](https://github.com/medenh/google-ads-workflow-kit-lite/archive/refs/heads/main.zip)**
 
+**For agencies and bilingual marketers:** [Choose a kit for Arabic client work](https://medenh.github.io/arabic-landing-page-kit-lite/agency.html), with free examples, language requirements and client-delivery licensing.
+
 Lite is useful on its own. It contains instructions, a focused reference, official source links and a fictional worked example. It includes no executable tools, Google Ads connection, credentials or automatic account changes.
 
 ## Try the example
