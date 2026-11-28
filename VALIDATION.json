@@ -1,0 +1,25 @@
+{
+  "release": "1.0.0",
+  "date": "2026-11-28",
+  "documentation_primary_language": "en",
+  "documentation_translations": [
+    "ar",
+    "es",
+    "zh-CN"
+  ],
+  "relative_links_checked": 33,
+  "missing_local_links": [],
+  "private_markers_found": [],
+  "full_paid_files_copied": false,
+  "license": "MIT",
+  "paid_product_license_separate": true,
+  "verification": {
+    "skill_frontmatter": "passed",
+    "independent_forward_review": "One prompted Codex review of a new syntheticreport; preserved positive/unknowngroups,offercontext andmaturity; no accountaction.",
+    "fixture_cost": 625,
+    "fixture_clicks": 63,
+    "fixture_known_conversions": 5,
+    "fixture_unknown_conversion_rows": 1,
+    "host_runtime": "No separate Claude Code session or automatic-discovery test was run for this Lite release."
+  }
+}

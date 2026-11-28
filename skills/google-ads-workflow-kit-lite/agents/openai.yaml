@@ -1,0 +1,6 @@
+interface:
+  display_name: "Google Ads Workflow Kit Lite"
+  short_description: "Manual Search terms review with missing-data checks"
+  default_prompt: "Use $google-ads-workflow-kit-lite to review my Search terms export and explain supported actions and missing evidence."
+policy:
+  allow_implicit_invocation: true
